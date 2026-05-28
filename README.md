@@ -12,31 +12,6 @@ Streamlit app for analyzing return distributions, volatility (Rolling/EWMA), z-s
 - Z-score visualization with reference bands
 - Summary statistics table
 
-## Run Locally
-
-```bash
-cd streamlit_apps/return-obs
-python -m venv .venv
-.venv\Scripts\activate        # Windows
-# source .venv/bin/activate   # macOS/Linux
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-The app will open at http://localhost:8501
-
-## Deploy to Streamlit Community Cloud
-
-1. Push this folder to a GitHub repository
-2. Go to https://share.streamlit.io
-3. Click "New app"
-4. Select:
-   - Repository: your-repo
-   - Branch: main
-   - Main file path: streamlit_apps/return-obs/app.py
-5. Click "Deploy"
-
-## Parameters
 
 | Parameter | Description |
 |-----------|-------------|
